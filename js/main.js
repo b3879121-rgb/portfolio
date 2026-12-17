@@ -171,7 +171,7 @@ const PROJECTS = [
     tags: ['企劃', '拍攝', '後製'],
     desc: '規劃製作不同病症主題的醫療短影音，以生動易懂的內容傳遞健康資訊，提升醫院形象。',
     points: ['依病症主題規劃系列內容', '企劃到後製流程標準化，每月產出近 10 支'],
-    links: [{ label: '觀看影片', url: drive('1ZnzJIrGZnQeJGkPYKdQk4XOf8zfE89Y8') }],
+    links: [{ label: '觀看影片', url: drive('1YwEFpdzbcQjluFgX3y4v2qsl_XhfRyu_') }],
     badge: 'VIDEO'
   },
   {
