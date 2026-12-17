@@ -132,7 +132,7 @@ const PROJECTS = [
     tags: ['Three.js', 'Playwright', 'ffmpeg'],
     desc: '45 秒產品動畫，以 Three.js 程式建模耳機並做出爆炸分解效果，Playwright 逐格擷取、ffmpeg 合成影片。',
     points: ['耳機模型全部用程式建立', 'Playwright 逐格擷取畫面，畫質穩定不掉格', 'ffmpeg 合成 45 秒成品'],
-    links: [{ label: '觀看影片', url: drive('10HHGjyvx22nMLkdA8TlsaqdkVhK-IR6h') }],
+    links: [{ label: '觀看影片', url: drive('1OqXXLsmuUPiTYYBM5Zgc2s_Sm3AFt9ue') }],
     badge: 'VIDEO'
   },
   {
@@ -140,7 +140,7 @@ const PROJECTS = [
     tags: ['Python', 'Blender', 'ffmpeg'],
     desc: '30 秒 Blender 動畫（雨夜街頭 → 地鐵車廂 → 小公寓），場景全部以 Python 腳本產生，ffmpeg 合成並加上配樂。',
     points: ['三個場景全部用 Python 腳本產生', '渲染可中斷接續，閃退時自動重啟', 'ffmpeg 合成 1080p 成品並加上配樂'],
-    links: [{ label: '觀看影片', url: drive('1y7OIzaYmXu9smWtn4ZUj87JGm0i7gFgv') }],
+    links: [{ label: '觀看影片', url: drive('1PqjVUn-jVUtv4reX5BrWGgCK45tHImJi') }],
     badge: 'VIDEO'
   },
   {
@@ -149,8 +149,8 @@ const PROJECTS = [
     desc: '用 AI 工具把平面產品圖做成產品影片：口紅影片以 Kling AI 生成，rosa 機器手臂以 Google Pomelli 製作。',
     points: ['口紅產品影片：Kling AI 生成', 'rosa 機器手臂：Google Pomelli 將產品圖製作成影片'],
     links: [
-      { label: '口紅影片', url: drive('1i6P-WXbazim7QnNe2yv-b8Q57dNeuwa8') },
-      { label: 'rosa 影片', url: drive('1vGwbuJdfWi8aostMdierlADwa_uylekS') }
+      { label: '口紅影片', url: drive('1kQASr70rRjsJcP3BazlwC9L7qXAavgrv') },
+      { label: 'rosa 影片', url: drive('1qnRpwhPzkRr2hfKihxPBufxvALWZwKLw') }
     ],
     badge: 'VIDEO'
   },
@@ -160,9 +160,9 @@ const PROJECTS = [
     desc: '製作民視戲劇、綜藝節目與演唱會短影音，吸引觀眾觸及並帶動節目正片觀看。',
     points: ['戲劇、綜藝、演唱會三種題材', '短影音導流到節目正片'],
     links: [
-      { label: '戲劇', url: drive('1JPcJx9wiefFxKCFm0wDCkuit_rvwhZjB') },
-      { label: '綜藝', url: drive('1llx30J4GjSEa8bglo9o79v5BOzLpNN5r') },
-      { label: '演唱會', url: drive('1juHtgDRvdlmU6sG2Hl9SgV1eiQQsLDyA') }
+      { label: '戲劇', url: drive('1iXISAeJqo7mcffBoyv3fYqHQoVYe0MC8') },
+      { label: '綜藝', url: drive('1BLjh8Vy1RVE2mp5rMWNlIgKjqOf6oUZc') },
+      { label: '演唱會', url: drive('12O3-vqRZNFhzg1wdiHElbFCiPySVhn_F') }
     ],
     badge: 'VIDEO'
   },
