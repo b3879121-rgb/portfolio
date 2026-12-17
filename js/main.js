@@ -179,7 +179,7 @@ const PROJECTS = [
     tags: ['影像企劃', '拍攝執行', '後製'],
     desc: '針對特定人物規劃系列影像企劃，負責溝通聯繫、拍攝執行及影片後製。',
     points: ['系列影像企劃', '溝通聯繫、拍攝執行到後製一手完成'],
-    links: [{ label: '觀看影片', url: drive('1_pKQwxELFVuQWpBPg2grdd-6KmLH6Ir4') }],
+    links: [{ label: '觀看影片', url: 'https://youtu.be/Qxk4bxjwOo8' }],
     badge: 'VIDEO'
   },
   {
